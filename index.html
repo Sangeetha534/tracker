@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Advanced Task Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+<h2>Smart Task Tracker</h2>
+<a href="dashboard.html">Dashboard</a>
+</nav>
+
+<div class="container">
+
+<h3>Add New Task</h3>
+
+<input type="text" id="taskInput" placeholder="Enter task">
+
+<select id="priority">
+<option value="high">High</option>
+<option value="medium">Medium</option>
+<option value="low">Low</option>
+</select>
+
+<select id="category">
+<option>Study</option>
+<option>Work</option>
+<option>Personal</option>
+<option>Project</option>
+</select>
+
+<input type="date" id="dueDate">
+
+<button onclick="addTask()">Add Task</button>
+
+<h3>Search Task</h3>
+<input type="text" id="search" placeholder="Search tasks..." onkeyup="searchTask()">
+
+<div class="filters">
+<button onclick="filterTasks('all')">All</button>
+<button onclick="filterTasks('completed')">Completed</button>
+<button onclick="filterTasks('pending')">Pending</button>
+</div>
+
+<div class="progress-container">
+<div id="progressBar"></div>
+</div>
+
+<ul id="taskList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
